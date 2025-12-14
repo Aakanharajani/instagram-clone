@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Instagram</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<header class="topbar">
+  <h1 class="logo">Instagram</h1>
+</header>
+
+<!-- STORIES -->
+<div class="stories" id="stories"></div>
+
+<!-- ADD POST -->
+<div class="add-post">
+  <input type="file" id="postImage">
+  <input type="text" id="postCaption" placeholder="Write a caption...">
+  <button onclick="addPost()">Post</button>
+</div>
+
+<!-- FEED -->
+<div id="feed"></div>
+
+<!-- COMMENTS MODAL -->
+<div class="modal" id="commentModal">
+  <div class="modal-box">
+    <h3>Comments</h3>
+    <div id="commentList"></div>
+    <input type="text" id="commentInput" placeholder="Add a comment">
+    <button onclick="addComment()">Post</button>
+    <button class="close-btn" onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
